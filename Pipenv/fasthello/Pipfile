@@ -1,0 +1,17 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+fastapi = ">=0.112"
+uvicorn = {extras = ["standard"], version = ">=0.30"}
+
+[dev-packages]
+build = "*"
+wheel = "*"
+setuptools = "*"
+
+[requires]
+python_version = "3.12"
+python_full_version = "3.12.3"

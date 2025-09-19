@@ -1,0 +1,2 @@
+[console_scripts]
+fasthello = fasthello.__main__:main

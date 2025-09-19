@@ -1,0 +1,22 @@
+[project]
+name = "fasthello"
+version = "0.1.0"
+description = "First Poetry Project"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Bernard Ofosu", email = "ofosubernard848@outlook.com" }]
+dependencies = [
+  "fastapi>=0.112",
+  "uvicorn[standard]>=0.30",
+]
+
+[project.scripts]
+fasthello = "fasthello.__main__:main"
+
+# 👇 Poetry-specific config lives here
+[tool.poetry]
+packages = [{ include = "fasthello", from = "src" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

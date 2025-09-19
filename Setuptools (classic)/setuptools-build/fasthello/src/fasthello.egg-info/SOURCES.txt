@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+setup.cfg
+src/fasthello/__init__.py
+src/fasthello/__main__.py
+src/fasthello/app.py
+src/fasthello.egg-info/PKG-INFO
+src/fasthello.egg-info/SOURCES.txt
+src/fasthello.egg-info/dependency_links.txt
+src/fasthello.egg-info/entry_points.txt
+src/fasthello.egg-info/requires.txt
+src/fasthello.egg-info/top_level.txt
